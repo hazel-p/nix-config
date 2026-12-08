@@ -34,7 +34,7 @@ To install new software or change settings, I add the relevant Nix expression to
 - Modded Minecraft servers using [nix-minecraft](https://github.com/Infinidoge/nix-minecraft)
 - Neovim managed by [nvf](https://github.com/NotAShelf/nvf)
 - Desktop logins managed by [tuigreet](https://github.com/apognu/tuigreet)
-- [Hyprland](https://wiki.hypr.land/) tiling window manager with [waybar](https://github.com/Alexays/Waybar), [rofi](https://github.com/davatorium/rofi), [awww](https://codeberg.org/LGFae/awww), and [more](hazel-home/desktop/wayland)!
+- [MangoWM](https://github.com/mangowm/mango) tiling window manager with [noctalia shell](https://noctalia.dev/shell), [rofi](https://github.com/davatorium/rofi), [awww](https://codeberg.org/LGFae/awww), and [more](hazel-home/desktop/wayland)!
 
 
 ## Deployed Systems
@@ -46,12 +46,6 @@ This is my main server, a Lenovo M920q, with 32GB RAM. It will host all of my se
 
 ### Melpomene
 This is my secondary server, an Optiplex 3070 Micro with 16GB RAM. It will host my Borg backups from Clio, as well as lighter services which do not create large amounts of critical data, such as Headscale or Blocky.
-
-### Erato
-This is my laptop, a HP Elitebook 745 G2. It has been 8 and a half years since I bought it second hand so it is very unreliable. Currently not switching on.
-
-### Thalia
-This will be my Steam Deck OLED, when I get round to changing the OS over to use Jovian rather than SteamOS. 
 
 ## Layout
 I have stuck to a set file heriarchy for this repository, seperating NixOS files by purpose and scope.
@@ -70,8 +64,6 @@ Repository:
 - Write a README for each folder detailing purposes
 
 Desktop:
-- Include Niri using current waybar and other Wayland WM accessories
-- Fully configure and rice wlogout
 - Possibly centralise colour schemes? Gruvbox-material-dark-hard is good enough
 
 Servers:
