@@ -164,11 +164,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1797405611,
-        "narHash": "sha256-iMsXDNpbcspfDmIYXLCA8e//BZe4bN12LSZVegiXxsc=",
+        "lastModified": 1797477629,
+        "narHash": "sha256-k+YTH+pkyVUI6kQ8nMxC1yJVGDgKsntwW9pxCOJqwUo=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "3a3ce11aece7908e9415511be1e1a206ea3e9874",
+        "rev": "da3e718d141c842e7f295767c28c11fd3c665901",
         "type": "github"
       },
       "original": {
@@ -201,11 +201,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1797362221,
-        "narHash": "sha256-oHlr8COT+VCntILhMZyMuen7vYheawMZ8nCAgCbx5Mw=",
+        "lastModified": 1797485472,
+        "narHash": "sha256-ngNHhfqsNKIMm0EWvp92P6QMStLfl+N3Kqqcqv30j5I=",
         "owner": "Infinidoge",
         "repo": "nix-minecraft",
-        "rev": "1e76a1bde26cf375a9cf94550026cc8175d816b7",
+        "rev": "8e3f76ea0c3706cdaef792c7056467e564e637e6",
         "type": "github"
       },
       "original": {
@@ -284,11 +284,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797373708,
-        "narHash": "sha256-eURcGtdnj8YLVGjoB5orWZ8SoG6FuAKyuvsUfB+itVg=",
+        "lastModified": 1797479851,
+        "narHash": "sha256-WxQqawv1izGMi0lyIfLq/+siSynPmP8s6yaB5VqXN44=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "2620481879140a3346a0228abbf736feb42ec338",
+        "rev": "eb5fdb2fbfef43e19ff10a534484e714e583844b",
         "type": "github"
       },
       "original": {
