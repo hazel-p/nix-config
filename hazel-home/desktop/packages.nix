@@ -12,6 +12,8 @@
     reaper
     krita
     stremio-linux-shell
+    unstablePkgs.freetube
+    vlc
 
     # Modding
     unstablePkgs.intiface-central
