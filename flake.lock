@@ -164,11 +164,11 @@
         "scenefx": "scenefx"
       },
       "locked": {
-        "lastModified": 1798189176,
-        "narHash": "sha256-WE6R78Rj+B4ztyb3sTdXX6jtRb3h7V4XrLok81ssLjk=",
+        "lastModified": 1798265716,
+        "narHash": "sha256-Q1RUS40whpMDON8lEKi6B85j03x/HW1ispgPhFz0v4o=",
         "owner": "mangowm",
         "repo": "mango",
-        "rev": "def3927e516bc9b9ce72a821b71a036ffe8cf198",
+        "rev": "f1705c2b838af70b501e1a53077ffaf47b486af8",
         "type": "github"
       },
       "original": {
@@ -201,11 +201,11 @@
         "systems": "systems_2"
       },
       "locked": {
-        "lastModified": 1798176900,
-        "narHash": "sha256-gWkemo1rjglLRDrYQkfVh3PtDx+42Sn2KkVFYPD55G8=",
+        "lastModified": 1798263060,
+        "narHash": "sha256-kLRAzOJAoTb6i7/A9533dB0rZDeZPk1TegBiVXnK88c=",
         "owner": "Infinidoge",
         "repo": "nix-minecraft",
-        "rev": "d09a6dfd1ac953234ff8fe3139786609b5ef7ad7",
+        "rev": "abcef6fce6842a1b700353b9f2b8475dcace68b1",
         "type": "github"
       },
       "original": {
@@ -263,11 +263,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1797892221,
-        "narHash": "sha256-prwHy0C0QfNuCFloU3kYw4FWSNToAoMHHJ2wrAoMJSw=",
+        "lastModified": 1798067562,
+        "narHash": "sha256-A6OQcR0uixYqRPYj4NhukmyBaryzfQWWkq9LRHEUMyI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d2459b10f99a84d4807eb2be29a0bb2ff2330323",
+        "rev": "90465a9eff07498f9617c2a97f2a048a421ea0e7",
         "type": "github"
       },
       "original": {
@@ -284,11 +284,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798072407,
-        "narHash": "sha256-DGA/a9jHyTB1qAedgil4eMT6clkTAQgRlUFwGGxNM2g=",
+        "lastModified": 1798276497,
+        "narHash": "sha256-IZGtjjYusNZOTJduSlwYMMcNYdF+Z9QtldmZjiyylVE=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "4990542c2812b4edc6da6148cc95446eeb444096",
+        "rev": "75567806512148785942533c525e9a6f11d6ee3b",
         "type": "github"
       },
       "original": {
@@ -306,11 +306,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797563930,
-        "narHash": "sha256-FLakDeFqDwIC3eVns09p7IZgRsb3RhBaRRDr1aXnC/s=",
+        "lastModified": 1798203465,
+        "narHash": "sha256-/PgaLvJ+pQE1vzpFeGuCKaWp3Q4vJSiclBrtifpPiHc=",
         "owner": "notashelf",
         "repo": "nvf",
-        "rev": "4c963ff4b6daef0ea57fe6a2e10ebc9e5b07e9d6",
+        "rev": "eddbe3036b445226e258c069a79312fe4635b6f6",
         "type": "github"
       },
       "original": {
